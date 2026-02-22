@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresa per Te! 🎁</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Quicksand:wght@400;600&display=swap');
+
+        body {
+            background-color: #ffe6e6;
+            font-family: 'Quicksand', sans-serif;
+            color: #4a4a4a;
+            margin: 0;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Caveat', cursive;
+            font-size: 4em;
+            color: #d10047;
+            margin-bottom: 10px;
+        }
+
+        p.intro {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+
+        .coupon-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .coupon {
+            background: white;
+            border: 3px dashed #ff4d4d;
+            border-radius: 15px;
+            padding: 30px 20px;
+            width: 250px;
+            box-shadow: 0 5px 15px rgba(209, 0, 71, 0.1);
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .coupon:hover {
+            transform: scale(1.05) rotate(-2deg);
+            background-color: #fff0f0;
+        }
+
+        .coupon-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .coupon h3 {
+            font-family: 'Caveat', cursive;
+            font-size: 2em;
+            color: #d10047;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 50px;
+            padding: 10px 30px;
+            background-color: #d10047;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: #ff4d4d;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>I Tuoi Coupon dell'Amore 🎟️</h1>
+    <p class="intro">Hai sbloccato un regalo speciale! Scegli quando usare questi coupon con me.</p>
+
+    <div class="coupon-container">
+        <div class="coupon" onclick="alert('Coupon valido da subito! Preparati ❤️')">
+            <div class="coupon-icon">💆‍♀️</div>
+            <h3>Buono per un massaggio rilassante</h3>
+        </div>
+
+        <div class="coupon" onclick="alert('Coupon valido! Scegli tu il ristorante 🍕')">
+            <div class="coupon-icon">🍽️</div>
+            <h3>Buono per una cena offerta da me</h3>
+        </div>
+
+        <div class="coupon" onclick="alert('Coupon valido! Divano, copertina e il tuo film preferito 🎬')">
+            <div class="coupon-icon">🍿</div>
+            <h3>Buono per una serata cinema a tua scelta</h3>
+        </div>
+
+        <div class="coupon" onclick="alert('Coupon valido! Abbraccio in arrivo in 3, 2, 1... 🤗')">
+            <div class="coupon-icon">🫂</div>
+            <h3>Buono per coccole illimitate</h3>
+        </div>
+    </div>
+
+    <a href="javascript:history.back()" class="back-btn">Torna alla home ❤️</a>
+
+</body>
+</html>

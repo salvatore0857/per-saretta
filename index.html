@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Per Te, Amore Mio ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Quicksand:wght@400;600&family=Dancing+Script:wght@700&display=swap');
+
+        :root {
+            --rosa-chiaro: #ffe6e6;
+            --rosa-medio: #ffb3b3;
+            --rosa-scuro: #d10047;
+            --rosso-cuore: #ff4d4d;
+        }
+
+        body {
+            background-color: var(--rosa-chiaro);
+            font-family: 'Quicksand', sans-serif;
+            color: #4a4a4a;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Effetto Cuoricini Vaganti */
+        .heart {
+            position: fixed;
+            top: -10%;
+            z-index: 999;
+            user-select: none;
+            pointer-events: none;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        header {
+            background: linear-gradient(to bottom, var(--rosa-medio), var(--rosa-chiaro));
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5em;
+            color: var(--rosa-scuro);
+            margin: 0;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #666;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Il Contatore Migliorato */
+        .counter-section {
+            background: white;
+            margin: 40px 0;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 20px rgba(209, 0, 71, 0.05);
+        }
+
+        .timer-display {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .timer-unit {
+            background: var(--rosa-chiaro);
+            padding: 10px 15px;
+            border-radius: 15px;
+            min-width: 80px;
+        }
+
+        .timer-unit span {
+            display: block;
+            font-size: 2.5em;
+            font-weight: bold;
+            color: var(--rosso-cuore);
+        }
+
+        .timer-unit label {
+            font-size: 0.9em;
+            color: var(--rosa-scuro);
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .counter-label {
+            font-family: 'Caveat', cursive;
+            font-size: 2.2em;
+            color: var(--rosa-scuro);
+            display: block;
+            margin-top: 15px;
+        }
+
+        .love-letter {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(209, 0, 71, 0.1);
+            margin-bottom: 50px;
+            font-size: 1.2em;
+            line-height: 1.8;
+            border-left: 5px solid var(--rosso-cuore);
+            text-align: left;
+        }
+
+        /* Gallery Polaroid */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .polaroid {
+            background: white;
+            padding: 15px 15px 40px 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+            width: 260px;
+        }
+
+        .polaroid:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .polaroid img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            background-color: #eee;
+        }
+
+        .caption {
+            font-family: 'Caveat', cursive;
+            font-size: 1.8em;
+            color: var(--rosa-scuro);
+            margin-top: 15px;
+        }
+
+        .extra-page {
+            margin-top: 80px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 30px;
+        }
+
+        /* NUOVO: Stile per il bottone sorpresa */
+        .btn-cuore {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 40px;
+            background-color: var(--rosso-cuore);
+            color: white;
+            text-decoration: none;
+            font-size: 1.5em;
+            font-weight: bold;
+            border-radius: 50px;
+            box-shadow: 0 8px 15px rgba(255, 77, 77, 0.4);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .btn-cuore:hover {
+            background-color: var(--rosa-scuro);
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 12px 20px rgba(209, 0, 71, 0.5);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        footer {
+            margin-top: 100px;
+            padding: 40px;
+            background-color: var(--rosa-scuro);
+            color: white;
+            font-family: 'Caveat', cursive;
+            font-size: 1.8em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Per Te, Amore Mio ❤️</h1>
+        <p class="subtitle">Ogni istante con te è un regalo prezioso</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="counter-section">
+            <div class="timer-display">
+                <div class="timer-unit">
+                    <span id="giorni">0</span>
+                    <label>Giorni</label>
+                </div>
+                <div class="timer-unit">
+                    <span id="ore">0</span>
+                    <label>Ore</label>
+                </div>
+                <div class="timer-unit">
+                    <span id="minuti">0</span>
+                    <label>Min</label>
+                </div>
+                <div class="timer-unit">
+                    <span id="secondi">0</span>
+                    <label>Sec</label>
+                </div>
+            </div>
+            <span class="counter-label">che rendi magica la mia vita</span>
+        </div>
+
+        <div class="love-letter">
+            <h2 style="font-family: 'Caveat'; font-size: 2.5em; color: var(--rosa-scuro);">Cara Saretta mia,</h2>
+            <p>Ho creato questo piccolo angolo tutto per noi. Qui dentro ci sono i nostri ricordi, i nostri momenti e un timer che conta ogni singolo secondo che passiamo insieme. Perché ogni istante con te conta.</p>
+            <p>Sei la mia complice, la mia migliore amica e il mio amore più grande.</p>
+            <p><strong>Sempre tuo.</strong></p>
+        </div>
+
+        <h2 style="font-family: 'Caveat'; font-size: 3em; color: var(--rosa-scuro);">I Nostri Scatti ✨</h2>
+        <div class="gallery">
+            <div class="polaroid">
+                <img src="fca4e517-c85b-46e7-a0c6-cb37f69a855c.jpg" alt="Noi">
+                <div class="caption">Inseparabili ❤️</div>
+            </div>
+            
+            <div class="polaroid" style="transform: rotate(-3deg);">
+                <img src="caf5fc07-6f66-49de-bd6e-92a0ae9d6357.jpg" alt="Noi">
+                <div class="caption">La mia gioia 🌟</div>
+            </div>
+
+            <div class="polaroid" style="transform: rotate(2deg);">
+                <img src="Immagine 2026-02-20 011101.png" alt="Noi">
+                <div class="caption">Noi, per sempre 🔒</div>
+            </div>
+        </div>
+
+        <div class="extra-page">
+            <h2 style="font-family: 'Caveat'; font-size: 3em; color: var(--rosa-scuro);">I "Perché" ti amo...</h2>
+            <ul style="list-style: none; padding: 0; font-size: 1.3em; line-height: 2;">
+                <li>🌸 Per come mi guardi con quegli occhietti.</li>
+                <li>🌸 Per la forza che mi dai ogni singolo giorno.</li>
+                <li>🌸 Per i tuoi messaggi della buonanotte che mi fanno sognare.</li>
+                <li>🌸 Semplicemente perché sei <b>tu</b>.</li>
+            </ul>
+        </div>
+
+        <div>
+            <a href="sorpresa.html" class="btn-cuore">Ho un'altra sorpresa per te 🎁</a>
+        </div>
+
+    </div>
+
+    <footer>
+        Costruito con amore per la ragazza più bella del mondo.
+    </footer>
+
+    <script>
+        // LOGICA PER IL CONTATORE IN TEMPO REALE
+        function aggiornaContatore() {
+            const dataInizio = new Date(2025, 9, 17, 0, 0, 0); // 17 Ottobre 2025
+            const adesso = new Date();
+            
+            const diffInMs = adesso - dataInizio;
+            
+            // Calcoli matematici per giorni, ore, minuti e secondi
+            const giorni = Math.floor(diffInMs / (1000 * 60 * 60 * 24));
+            const ore = Math.floor((diffInMs % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minuti = Math.floor((diffInMs % (1000 * 60 * 60)) / (1000 * 60));
+            const secondi = Math.floor((diffInMs % (1000 * 60)) / 1000);
+            
+            // Aggiorna l'interfaccia
+            document.getElementById('giorni').innerText = giorni >= 0 ? giorni : 0;
+            document.getElementById('ore').innerText = ore >= 0 ? ore : 0;
+            document.getElementById('minuti').innerText = minuti >= 0 ? minuti : 0;
+            document.getElementById('secondi').innerText = secondi >= 0 ? secondi : 0;
+        }
+
+        // Funzione per creare i cuori
+        function creaCuore() {
+            const cuore = document.createElement('div');
+            cuore.classList.add('heart');
+            cuore.innerHTML = '❤️';
+            cuore.style.left = Math.random() * 100 + 'vw';
+            cuore.style.animationDuration = Math.random() * 3 + 2 + 's';
+            cuore.style.opacity = Math.random();
+            cuore.style.fontSize = Math.random() * 20 + 10 + 'px';
+            document.body.appendChild(cuore);
+            setTimeout(() => { cuore.remove(); }, 5000);
+        }
+
+        // Avvia il timer ogni secondo
+        setInterval(aggiornaContatore, 1000);
+        // Avvia la pioggia di cuori
+        setInterval(creaCuore, 400);
+        
+        // Esegui subito il primo calcolo
+        aggiornaContatore();
+    </script>
+</body>
+</html>
